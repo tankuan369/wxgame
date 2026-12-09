@@ -1,0 +1,16 @@
+# 微信开发者工具生成的本地私有配置（含个人 appid、编译设置，不应进仓库）
+project.private.config.json
+
+# 依赖与构建产物
+node_modules/
+miniprogram_npm/
+dist/
+
+# 日志与系统临时文件
+*.log
+.DS_Store
+Thumbs.db
+
+# 编辑器个人配置
+.vscode/
+.idea/
