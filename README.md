@@ -67,3 +67,4 @@ wxgame/
 node test_logic.js     # 规则层：第2关解序列 144 步通关、三关贪心通关率
 node test_runtime.js   # 运行时：mock wx，走真实触摸链路验证点击/消除/通关/失败/道具
 ```
+运行环境：微信开发者工具 + Node 18+
